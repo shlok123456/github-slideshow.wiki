@@ -1,0 +1,15 @@
+Welcome to the github-slideshow wiki!
+<!doctype html>
+<html>
+<style>
+h1 {
+       text-shadow: 2px 2px red;
+}
+</style>
+</head>
+<body>
+
+<h1>text-shadow effect!</h1>
+
+</body>
+</html>
